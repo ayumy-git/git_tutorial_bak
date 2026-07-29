@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/ayumy-git/git_tutorial_bak/issues"
   },
-  "homepage": "https://github.com/ayumy-git/git_tutorial_bak#readme"
+  "homepage": "https://github.com/ayumy-git/git_tutorial_bak#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
 }
